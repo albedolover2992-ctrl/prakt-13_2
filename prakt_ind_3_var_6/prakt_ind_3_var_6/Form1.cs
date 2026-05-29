@@ -1,0 +1,10 @@
+namespace prakt_ind_3_var_6
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+    }
+}
